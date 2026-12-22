@@ -1,0 +1,172 @@
+{
+  "inputBlob": "1cfcc8675ed6e2e36ee48a477c196ee48a105a6f",
+  "cells": [
+    {
+      "id": "ibft16req_ima",
+      "q": "BL",
+      "n": 10,
+      "median": -0.01201296506222721
+    },
+    {
+      "id": "ibft16req_ima",
+      "q": "BR",
+      "n": 13,
+      "median": -0.04324638284029392
+    },
+    {
+      "id": "ibft16req_ima",
+      "q": "TL",
+      "n": 9,
+      "median": -0.01925960109636038
+    },
+    {
+      "id": "ibft16req_ima",
+      "q": "TR",
+      "n": 8,
+      "median": -0.023758786245768715
+    },
+    {
+      "id": "icp910qoq_ima",
+      "q": "BL",
+      "n": 5,
+      "median": -0.012802972108265198
+    },
+    {
+      "id": "icp910qoq_ima",
+      "q": "BR",
+      "n": 2,
+      "median": 0.007044517688007457
+    },
+    {
+      "id": "icp910qoq_ima",
+      "q": "TL",
+      "n": 20,
+      "median": 0.02406200890518395
+    },
+    {
+      "id": "icp910qoq_ima",
+      "q": "TR",
+      "n": 3,
+      "median": -0.02823462946753086
+    }
+  ],
+  "results": [
+    {
+      "min_pixels": 1,
+      "full": {
+        "n_cells": 8,
+        "estimate": -0.013526101278406859
+      },
+      "leave_one_quadrant_out": [
+        {
+          "q": "BL",
+          "result": {
+            "n_cells": 6,
+            "estimate": -0.013898812176127076
+          }
+        },
+        {
+          "q": "BR",
+          "result": {
+            "n_cells": 6,
+            "estimate": -0.012001157512494734
+          }
+        },
+        {
+          "q": "TL",
+          "result": {
+            "n_cells": 6,
+            "estimate": -0.018835203006013074
+          }
+        },
+        {
+          "q": "TR",
+          "result": {
+            "n_cells": 6,
+            "estimate": -0.009369232418992549
+          }
+        }
+      ]
+    },
+    {
+      "min_pixels": 3,
+      "full": {
+        "n_cells": 7,
+        "estimate": -0.015113982350683295
+      },
+      "leave_one_quadrant_out": [
+        {
+          "q": "BL",
+          "result": {
+            "n_cells": 5,
+            "estimate": -0.015420616837657228
+          }
+        },
+        {
+          "q": "BR",
+          "result": {
+            "n_cells": 6,
+            "estimate": -0.012001157512494734
+          }
+        },
+        {
+          "q": "TL",
+          "result": {
+            "n_cells": 5,
+            "estimate": -0.023429089418663986
+          }
+        },
+        {
+          "q": "TR",
+          "result": {
+            "n_cells": 5,
+            "estimate": -0.009605065633917229
+          }
+        }
+      ]
+    },
+    {
+      "min_pixels": 5,
+      "full": {
+        "n_cells": 6,
+        "estimate": -0.00946995770635159
+      },
+      "leave_one_quadrant_out": [
+        {
+          "q": "BL",
+          "result": {
+            "n_cells": 4,
+            "estimate": -0.0023464572444785257
+          }
+        },
+        {
+          "q": "BR",
+          "result": {
+            "n_cells": 5,
+            "estimate": -0.006357132868163029
+          }
+        },
+        {
+          "q": "TL",
+          "result": {
+            "n_cells": 4,
+            "estimate": -0.01957117507884757
+          }
+        },
+        {
+          "q": "TR",
+          "result": {
+            "n_cells": 5,
+            "estimate": -0.009605065633917229
+          }
+        }
+      ]
+    }
+  ],
+  "checks": [
+    "70 finite pixel records",
+    "two exposure IDs",
+    "pooled median regression"
+  ],
+  "limitations": "Equal weight per represented quadrant within each exposure then per exposure. Cell coverage differs; no population uncertainty or detector-wide inference. Leave-one-quadrant-out range is sensitivity, not confidence interval."
+}
